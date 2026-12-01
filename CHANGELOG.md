@@ -1,5 +1,9 @@
 # Changelog
 
+## 9.1 — 2026-12-01
+
+- Avoid using old global Dotclear variable names
+
 ## 9.0 — 2026-11-08
 
 - Cope with new behavior coreContentFilterV2 instead of coreContentFilter, 2.40+
