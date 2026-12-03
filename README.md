@@ -1,17 +1,14 @@
-Lazy Loading plugin for Dotclear 2
+# Plugin Lazy Loading pour Dotclear 2
 
 [![Release](https://img.shields.io/github/v/release/franck-paul/lazyLoading)](https://github.com/franck-paul/lazyLoading/releases)
 [![Date](https://img.shields.io/github/release-date/franck-paul/lazyLoading)](https://github.com/franck-paul/lazyLoading/releases)
 [![Issues](https://img.shields.io/github/issues/franck-paul/lazyLoading)](https://github.com/franck-paul/lazyLoading/issues)
 [![License](https://img.shields.io/github/license/franck-paul/lazyLoading)](https://github.com/franck-paul/lazyLoading/blob/main/LICENSE)
 
-==================================
+## Présentation
 
-This plugin adds loading="lazy" attribute for img and iframe html element in contents of entries and comments.
-Inspired by the [WP Lazy Loading plugin](https://github.com/WordPress/wp-lazy-loading)
+Ajoute l’attribut `loading="lazy"` aux images et aux cadres intégrés des billets et commentaires pour différer leur chargement.
 
-It also adds decoding="async" attribute it there is no alt attribute or if it is empty.
+Inspiré du [plugin WP Lazy Loading](https://github.com/WordPress/wp-lazy-loading).
 
-Must be activated for the blog (see blog parameters)
-
-Author: Franck Paul - [Blog](https://open-time.net/)
+Il ajoute également l’attribut `decoding="async"` si l’attribut `alt` est absent ou vide.
