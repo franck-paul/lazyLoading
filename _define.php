@@ -18,9 +18,9 @@ if (isset($this) && is_object($this) && method_exists($this, 'registerModule') &
         'lazyLoading',
         'Implements lazy loading attribute for images and iframes',
         'Franck Paul',
-        '9.1',
+        '9.1.1',
         [
-            'date'        => '2026-12-01T12:21:55+0100',
+            'date'        => '2026-12-23T07:58:01+0100',
             'requires'    => [['core', '2.40']],
             'permissions' => 'My',
             'type'        => 'plugin',
